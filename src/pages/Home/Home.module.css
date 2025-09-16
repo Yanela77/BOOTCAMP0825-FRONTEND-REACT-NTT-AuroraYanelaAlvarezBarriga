@@ -1,0 +1,234 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #023047;
+  padding: 5px 20px;
+  border-radius: 8px;
+}
+
+/* Logo responsive */
+.logo {
+  padding: 10px;
+  width: 60px;
+}
+
+@media (min-width: 768px) {
+  .logo {
+    width: 60px;
+  }
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Botón carrito */
+.cartBtn {
+  padding: 8px 14px;
+  background: #FB8500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.cartBtn:hover {
+  background: #d97300;
+}
+
+/* Buscador */
+.searchBar {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #54AFBC;
+  border-radius: 6px;
+}
+
+.clearBtn {
+  background: #54AFBC;
+  color: white;
+  border: none;
+  padding: 0 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.clearBtn:hover {
+  background: #3d8d9c;
+}
+
+/* Categorías */
+.categoriesWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px 0;
+  flex: 1;
+  scrollbar-width: none;
+}
+
+.categories::-webkit-scrollbar {
+  display: none;
+}
+
+.categoryBtn {
+  flex: 0 0 auto;
+  background: #54AFBC;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.categoryBtn:hover {
+  background: #3d8d9c;
+}
+.active {
+  background: #023047;
+}
+
+/* Grid de productos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.image {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.productTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #023047;
+}
+
+.description {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #FB8500;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.stock {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.addBtn {
+  padding: 8px;
+  background: #023047;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.addBtn:hover {
+  background: #54AFBC;
+}
+
+/* Errores */
+.error {
+  color: #dc2626;
+  margin-bottom: 10px;
+}
+
+/* Filtro */
+.filterContainer {
+  display: flex;
+  justify-content: left;
+  margin: 20px 0;
+}
+
+.filter {
+  padding: 10px;
+  border: 1px solid #023047;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #fff;
+  color: #023047;
+  cursor: pointer;
+}
+.filter:focus {
+  outline: none;
+  border-color: #54AFBC;
+}
+
+/* Flechas del carrusel */
+.arrow {
+  background: #54AFBC;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+}
+.arrow:hover {
+  background: #3d8d9c;
+}
+
+/* Botón mostrar más */
+.showMoreContainer {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.showMoreBtn {
+  background: #FB8500;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.showMoreBtn:hover {
+  background: #d97300;
+}

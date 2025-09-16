@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -68,6 +67,72 @@ export default tseslint.config([
   },
 ])
 ```
-=======
-# Proyecto-NTTDATA
->>>>>>> da9e4c17b744f1192b50211e4fe0a57f3bb730c5
+
+# 🛒 Tienda NTT
+
+Proyecto web desarrollado con **React, Vite y TypeScript**, que incluye un flujo completo de:
+
+- Login con validación contra API (`https://dummyjson.com/auth/login`).
+- Página de Inicio con productos y categorías filtrables.
+- Carrito de compras con contexto global.
+- Resumen de compra con formulario de datos y validaciones.
+
+## 🚀 Tecnologías usadas
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [CSS Modules](https://github.com/css-modules/css-modules)
+- Context API (para manejar el carrito)
+
+## 📂 Estructura del proyecto
+```
+src/
+ ├── assets/           # Imágenes y logos
+ ├── components/       # Componentes reutilizables (Header, Modal, etc.)
+ ├── contexts/         # Contexto global (CartContext)
+ ├── pages/            # Vistas principales (Login, Home, Resumen)
+ ├── App.tsx           # Definición de rutas
+ ├── main.tsx          # Punto de entrada
+ └── styles/           # Archivos CSS modules
+```
+
+## ⚙️ Instalación y ejecución
+1. Clonar el repositorio:
+   ```bash
+   git clone https://github.com/usuario/ProyectoNTTData.git
+   ```
+2. Entrar al directorio:
+   ```bash
+   cd ProyectoNTTData
+   ```
+3. Instalar dependencias:
+   ```bash
+   npm install
+   ```
+4. Levantar el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+5. Abrir en el navegador:
+   ```
+   http://localhost:5173
+   ```
+
+## 🔑 Funcionalidades principales
+- **Login**:
+  - Valida usuario y contraseña.
+  - Muestra errores si las credenciales son incorrectas o si la API falla.
+  - Incluye opción de “Olvidé contraseña”.
+
+- **Home**:
+  - Lista productos desde la API de DummyJSON.
+  - Barra de búsqueda y filtro de categorías.
+  - Botón para agregar productos al carrito.
+
+- **Carrito / Resumen**:
+  - Listado de productos seleccionados.
+  - Formulario de envío con validaciones en tiempo real.
+  - Confirmación de compra en modal con resumen.
+
+## 👩‍💻 Autora
+Proyecto desarrollado por **Yanela** como parte de práctica de desarrollo con **React y Vite**.
