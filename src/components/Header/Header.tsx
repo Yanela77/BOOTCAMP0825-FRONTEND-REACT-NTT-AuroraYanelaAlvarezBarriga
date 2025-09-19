@@ -6,7 +6,7 @@ import logo from "../../assets/logo.svg";
 
 interface HeaderProps {
   title: string;
-  showCart?: boolean; // mostrar botón de carrito (por defecto true)
+  showCart?: boolean;
 }
 
 export default function Header({ title, showCart = true }: HeaderProps) {
@@ -14,32 +14,41 @@ export default function Header({ title, showCart = true }: HeaderProps) {
   const { state: cart } = useCart();
 
   const handleLogout = () => {
-    localStorage.removeItem("user"); // eliminamos sesión
-    navigate("/"); // redirige al login
+    localStorage.removeItem("user");
+    navigate("/");
   };
 
   return (
     <header className={styles.header}>
       <img
+        data-testid="logo"   // test
         src={logo}
         alt="Logo"
         className={styles.logo}
         onClick={() => navigate("/home")}
       />
-      <h1 className={styles.title}>{title}</h1>
+      <h1 data-testid="title" className={styles.title}>{title}</h1>
 
       <div className={styles.actions}>
         {showCart && (
           <button
+            data-testid="cart-button"   // test
             className={styles.cartBtn}
             onClick={() => navigate("/resumen")}
           >
             Ver Carrito (
-            {cart.items.reduce((total, item) => total + item.quantity, 0)})
+            {
+              cart.items.reduce((total, item) => total + item.quantity, 0)
+            }
+            )
           </button>
         )}
 
-        <button className={styles.logoutBtn} onClick={handleLogout}>
+        <button
+          data-testid="logout-button"   // test
+          className={styles.logoutBtn}
+          onClick={handleLogout}
+        >
           Cerrar Sesión
         </button>
       </div>
